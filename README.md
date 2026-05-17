@@ -1,4 +1,4 @@
-# Date Picker Automation
+# Date Picker Automation Assignment
 
 This is my solution for the QA Testing assignment using Selenium WebDriver with Java.
 
